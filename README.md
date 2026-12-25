@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I have completed Post Graduation from Computer Science and developed apps as a Java Backend Developer who approaches engineering with a researcher's discipline before writing my first production API, <br>I co-authored (2nd author and corresponding author) published ML paper predicting cancer aggressiveness from mp-MRI scans. That habit of testing assumptions rigorously now shows up in how I build backend<br>systems.<br><br>🔭 Currently building a Full stack backend focus project app, Dockerized and shipped through a CI/CD pipeline I set up myself with GitHub<br>Actions<br>🌱 Deepening my grip on Docker, Docker Compose, and CI/CD  not just using tools, but understanding why they're built the way they are<br>🎓 M.Tech in Computer Science | Published researcher in applied ML (radiomics, medical imaging)<br>💬 Ask me about Java, Spring Boot, REST API design, or how machine learning is used in cancer diagnostics"
+  <img src="assets/about.svg" width="100%" alt="About me: Java Backend Developer and co-author of a published ML research paper."
 >
 </p>
 
@@ -20,6 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/YadavRahulSC?tab=repositories"><img src="assets/project-1.svg" width="49%" alt="Versify AI: Turns prompts into motivational quote visuals using Spring AI."></a>
+  <a href="https://github.com/YadavRahulSC/Machine-Learning-Based-Prediction-of-Prostate-Cancer-Aggressiveness-Using-Mp-MRI-"><img src="assets/project-2.svg" width="49%" alt="Prostate Cancer ML: published research on predicting cancer aggressiveness from mp-MRI."></a>
 </p>
 
 <p align="center">

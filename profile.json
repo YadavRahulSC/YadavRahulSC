@@ -5,7 +5,7 @@
   "roles": [
     "Java Backend Developer",
     "M.Tech CSE",
-    "ML researcher"
+    "First Division"
   ],
   "chips": [
     "@YadavRahulSC",
@@ -13,8 +13,7 @@
   ],
   "headlines": [
     "I build backend systems with Spring Boot.",
-    "Co-author of a published ML research paper.",
-    "Learning Docker, Docker Compose and CI/CD."
+    "Co-author of a published ML research paper."
   ],
   "about": "Computer Science postgraduate and Java Backend Developer. I work with Spring Boot, Spring Security, PostgreSQL, MongoDB and Spring AI. I am second and corresponding author of a paper on predicting prostate cancer aggressiveness from mp-MRI using machine learning.",
   "now": "building a backend-focused full stack app with Docker and CI/CD.",

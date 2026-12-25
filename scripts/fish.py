@@ -117,7 +117,7 @@ def fish_shape():
         '<ellipse cx="-10" cy="0" rx="12" ry="8" fill="url(#fb)"/>'
         '<path d="M-15 -6 Q-12 0 -15 6" stroke="#ffffff" stroke-opacity=".45" stroke-width="1.4" fill="none"/>'
         '<circle cx="-5" cy="0" r="2.6" fill="#ffffff"/><circle cx="-4.4" cy="0" r="1.3" fill="#0d1117"/>'
-        '<polygon points="-2,0 2.5,-1 2.5,1" fill="#0b1630">'
+        '<polygon points="-2,0 2.5,-1 2.5,1" fill="#0b211a">'
         '<animate attributeName="points" values="-2,0 2.5,-1 2.5,1;-3,0 2.5,-4.5 2.5,4.5;-2,0 2.5,-1 2.5,1" dur=".45s" repeatCount="indefinite"/></polygon>'
     )
 
@@ -145,7 +145,7 @@ def render(weeks, total):
     back = (move + .4) / T
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Fish tank: a fish swims through the empty days of the contribution graph and eats the food in them.">',
-         '<defs><linearGradient id="tank" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#121a46"/><stop offset=".6" stop-color="#0a1230"/><stop offset="1" stop-color="#05141c"/></linearGradient>'
+         '<defs><linearGradient id="tank" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#0f3d2e"/><stop offset=".6" stop-color="#0b1f19"/><stop offset="1" stop-color="#05120d"/></linearGradient>'
          '<linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe8ff" stop-opacity=".09"/><stop offset="1" stop-color="#9fe8ff" stop-opacity="0"/></linearGradient>'
          '<linearGradient id="fb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a3d"/></linearGradient>'
          f'<clipPath id="panel"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>',

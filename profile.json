@@ -1,20 +1,57 @@
 {
   "username": "YadavRahulSC",
   "name": "Yadav Rahul Suresh Chandra",
-  "accent": "#d7ff3c",
-  "roles": ["Java Backend Developer", "M.Tech CSE", "ML researcher"],
-  "chips": ["@YadavRahulSC", "Noida, India"],
-  "headlines": ["I build backend systems with Spring Boot.", "Co-author of a published ML research paper.", "Learning Docker, Docker Compose and CI/CD."],
+  "accent": "#ffa23a",
+  "roles": [
+    "Java Backend Developer",
+    "M.Tech CSE",
+    "ML researcher"
+  ],
+  "chips": [
+    "@YadavRahulSC",
+    "Noida, India"
+  ],
+  "headlines": [
+    "I build backend systems with Spring Boot.",
+    "Co-author of a published ML research paper.",
+    "Learning Docker, Docker Compose and CI/CD."
+  ],
   "about": "Computer Science postgraduate and Java Backend Developer. I work with Spring Boot, Spring Security, PostgreSQL, MongoDB and Spring AI. I am second and corresponding author of a paper on predicting prostate cancer aggressiveness from mp-MRI using machine learning.",
   "now": "building a backend-focused full stack app with Docker and CI/CD.",
   "links": [
-    {"kind": "linkedin", "label": "LinkedIn", "handle": "Yadav Rahul", "url": "https://www.linkedin.com/in/yadav-rahul-suresh-chandra-1b749a185"},
-    {"kind": "email", "label": "Gmail", "handle": "yrahulsc@gmail.com", "url": "mailto:yrahulsc@gmail.com"},
-    {"kind": "website", "label": "Portfolio", "handle": "yadav-rahul-sc", "url": "https://yadav-rahul-sc.vercel.app"},
-    {"kind": "x", "label": "X", "handle": "@YadavRahulSC", "url": "https://x.com/YadavRahulSC"}
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "Yadav Rahul",
+      "url": "https://www.linkedin.com/in/yadav-rahul-suresh-chandra-1b749a185"
+    },
+    {
+      "kind": "email",
+      "label": "Gmail",
+      "handle": "yrahulsc@gmail.com",
+      "url": "mailto:yrahulsc@gmail.com"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "yadav-rahul-sc",
+      "url": "https://yadav-rahul-sc.vercel.app"
+    },
+    {
+      "kind": "x",
+      "label": "X",
+      "handle": "@YadavRahulSC",
+      "url": "https://x.com/YadavRahulSC"
+    }
   ],
   "work_subtitle": "things I built",
   "projects": [
-    {"repo": "Versify AI", "url": "https://github.com/YadavRahulSC?tab=repositories", "description": "Turns prompts into motivational quote visuals using Spring AI.", "language": "Java", "language_color": "#b07219"}
+    {
+      "repo": "Versify AI",
+      "url": "https://github.com/YadavRahulSC?tab=repositories",
+      "description": "Turns prompts into motivational quote visuals using Spring AI.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
   ]
 }

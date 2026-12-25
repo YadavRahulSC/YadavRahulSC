@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Yadav Rahul Suresh Chandra. Java Backend Developer / M.Tech CSE / ML researcher.">
+  <img src="assets/hero.svg" width="100%" alt="Yadav Rahul Suresh Chandra. Java Backend Developer / M.Tech CSE.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build backend systems with Spring Boot. Co-author of a published ML research paper. Learning Docker, Docker Compose and CI/CD. Computer Science postgraduate and Java Backend Developer. I work with Spring Boot, Spring Security, PostgreSQL, MongoDB and Spring AI. I am second and corresponding author of a paper on predicting prostate cancer aggressiveness from mp-MRI using machine learning. Right now: building a backend-focused full stack app with Docker and CI/CD.">
+  <img src="assets/about.svg" width="100%" alt="I have completed Post Graduation from Computer Science and developed apps as a Java Backend Developer who approaches engineering with a researcher's discipline before writing my first production API, <br>I co-authored (2nd author and corresponding author) published ML paper predicting cancer aggressiveness from mp-MRI scans. That habit of testing assumptions rigorously now shows up in how I build backend<br>systems.<br><br>🔭 Currently building a Full stack backend focus project app, Dockerized and shipped through a CI/CD pipeline I set up myself with GitHub<br>Actions<br>🌱 Deepening my grip on Docker, Docker Compose, and CI/CD  not just using tools, but understanding why they're built the way they are<br>🎓 M.Tech in Computer Science | Published researcher in applied ML (radiomics, medical imaging)<br>💬 Ask me about Java, Spring Boot, REST API design, or how machine learning is used in cancer diagnostics"
+>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,docker,githubactions,git,postman,grafana,prometheus&perline=10" alt="Tools I use: Java, Spring, PostgreSQL, MongoDB, Docker, GitHub Actions, Git, Postman, Grafana, Prometheus">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,docker,githubactions,git,postman,grafana,prometheus&perline=10" alt="Tools: Java, Spring, PostgreSQL, MongoDB, Docker, GitHub Actions, Git, Postman, Grafana, Prometheus">
 </p>
 
 <p align="center">

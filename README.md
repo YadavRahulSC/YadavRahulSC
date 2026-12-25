@@ -1,21 +1,34 @@
-# 💫 About Me:
-I'm **Yadav Rahul Suresh Chandra** completed Post Graduation from Computer Science as Aspiring Java Backend Developer who approaches engineering with a researcher's discipline before writing my first production API, <br>I co-authored (2nd author and corresponding author) published ML paper predicting cancer aggressiveness from mp-MRI scans. That habit of testing assumptions rigorously now shows up in how I build backend<br>systems.<br><br>🔭 Currently building a Full stack backend focus project app, Dockerized and shipped through a CI/CD pipeline I set up myself with GitHub<br>Actions<br>🌱 Deepening my grip on Docker, Docker Compose, and CI/CD  not just using tools, but understanding why they're built the way they are<br>🎓 M.Tech in Computer Science | Published researcher in applied ML (radiomics, medical imaging)<br>💬 Ask me about Java, Spring Boot, REST API design, or how machine learning is used in cancer diagnostics
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Yadav Rahul Suresh Chandra. Java Backend Developer / M.Tech CSE / ML researcher.">
+</p>
 
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build backend systems with Spring Boot. Co-author of a published ML research paper. Learning Docker, Docker Compose and CI/CD. Computer Science postgraduate and Java Backend Developer. I work with Spring Boot, Spring Security, PostgreSQL, MongoDB and Spring AI. I am second and corresponding author of a paper on predicting prostate cancer aggressiveness from mp-MRI using machine learning. Right now: building a backend-focused full stack app with Docker and CI/CD.">
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yadav-rahul-suresh-chandra/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/YadavRahulSC) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yrahulsc@gmail.com) 
+<p align="center">
+  <a href="https://www.linkedin.com/in/yadav-rahul-suresh-chandra-1b749a185"><img src="assets/link-1.svg" width="24%" alt="LinkedIn Yadav Rahul"></a>
+  <a href="mailto:yrahulsc@gmail.com"><img src="assets/link-2.svg" width="24%" alt="Gmail yrahulsc@gmail.com"></a>
+  <a href="https://yadav-rahul-sc.vercel.app"><img src="assets/link-3.svg" width="24%" alt="Portfolio yadav-rahul-sc"></a>
+  <a href="https://x.com/YadavRahulSC"><img src="assets/link-4.svg" width="24%" alt="X @YadavRahulSC"></a>
+</p>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=YadavRahulSC&theme=buefy&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=YadavRahulSC&theme=buefy&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=YadavRahulSC&theme=buefy&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<p align="center">
+  <a href="https://github.com/YadavRahulSC?tab=repositories"><img src="assets/project-1.svg" width="49%" alt="Versify AI: Turns prompts into motivational quote visuals using Spring AI."></a>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=YadavRahulSC&icon=7&color=8)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mongodb,docker,githubactions,git,postman,grafana,prometheus&perline=10" alt="Tools I use: Java, Spring, PostgreSQL, MongoDB, Docker, GitHub Actions, Git, Postman, Grafana, Prometheus">
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="YadavRahulSC's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of YadavRahulSC's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
